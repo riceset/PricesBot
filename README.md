@@ -1,6 +1,11 @@
-# PricesBot
+<h1 align="center">PricesBot</h1>
 
-## Quick Introduction
+<p align="center"><b><i>An experimental Python Twitter bot for cryptocurrency price lookups.</i></b></p>
+
+> [!NOTE]
+> Historical personal project from 2021. The original Twitter and Nomics integrations are preserved for reference; current service compatibility has not been tested, and this is not a live price service.
+
+## Overview
 PricesBot is a Twitter bot that when mentioned, analyzes the tweet, and replies with the current price of all the valid cryptocurrencies on the mention's hashtags. It certifies the hashtag contains a valid cryptocurrency and only makes an API call requesting the prices of the cryptocurrencies mentioned, if it's a valid one.
 
 ## Understanding
