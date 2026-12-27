@@ -17,6 +17,18 @@ flowchart LR
 
 The bot extracted ticker symbols from mentions, intersected them with the bundled cryptocurrency-symbol list, and requested prices only for recognized symbols. It stored the last processed mention ID to avoid duplicate replies.
 
+## Offline demonstration
+
+<p align="center"><img src="docs/assets/demo.png" width="760" alt="Actual offline cryptocurrency symbol loading test"></p>
+
+*The actual `symbols.py` module and bundled dictionary were used in a small offline harness; no price service or Twitter API was contacted.*
+
+```python
+from symbols import symbols
+example = ["BTC", "Pokemon", "ETH", "Nintendo"]
+print([s for s in example if s.upper() in symbols])
+```
+
 ## Example input
 
 These are historical request formats rather than live requests:
